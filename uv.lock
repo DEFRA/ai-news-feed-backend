@@ -168,7 +168,7 @@ wheels = [
 ]
 
 [[package]]
-name = "cdp-python-backend-template"
+name = "ai-news-feed-backend"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
